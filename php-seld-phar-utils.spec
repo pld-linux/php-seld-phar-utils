@@ -1,12 +1,12 @@
 %define		pkgname	phar-utils
 Summary:	PHAR file format utilities
 Name:		php-seld-%{pkgname}
-Version:	1.2.2
+Version:	1.2.3
 Release:	1
 License:	MIT
 Group:		Development/Libraries
 Source0:	https://github.com/Seldaek/phar-utils/archive/%{version}/%{pkgname}-%{version}.tar.gz
-# Source0-md5:	dc2e503c5d703a34c3770aef670e3fa0
+# Source0-md5:	e97801b535845863935c0a8f4c53376a
 URL:		https://github.com/Seldaek/phar-utils
 BuildRequires:	php(core) >= 5.3
 Requires:	php(core) >= 5.3.0
